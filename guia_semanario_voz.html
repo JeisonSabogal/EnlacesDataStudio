@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cómo navegar y usar la herramienta</title>
+  <style>
+    /* Reinicio general */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #202124;
+      padding: 24px;
+      line-height: 1.5;
+    }
+
+    /* Tarjeta blanca contenedora */
+    .card {
+      background: #ffffff;
+      border: 1px solid #dadce0;
+      border-radius: 8px;
+      padding: 20px 24px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Título y línea inferior en amarillo institucional CNMH */
+    h2 {
+      font-size: 16px;
+      color: #D98F15;
+      margin-bottom: 14px;
+      border-bottom: 2px solid #F5A823;
+      padding-bottom: 8px;
+    }
+
+    p {
+      font-size: 13px;
+      color: #3c4043;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      font-size: 12.5px;
+      color: #4a4d51;
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: #202124;
+    }
+
+    /* Botón inferior en amarillo institucional */
+    .btn-cerrar {
+      margin-top: 16px;
+      background-color: #F5A823;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: block;
+      margin-left: auto;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn-cerrar:hover {
+      background-color: #D98F15;
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Cómo navegar y usar la herramienta</h2>
+
+    <p><strong>Aplicar filtros de búsqueda:</strong> Utilizar los menús desplegables y controles disponibles en cada vista para acotar los registros según tu consulta.</p>
+    <ul>
+      <li><strong>¿Dónde ocurrió?</strong> Filtrar por Departamento, Municipio o País, o explorar directamente sobre los mapas interactivos.</li>
+      <li><strong>¿Qué tema busca?</strong> Seleccionar según Tema / Palabras claves (ej. debate político, condiciones laborales, sindicatos, participación política).</li>
+      <li><strong>¿Qué tipo de material necesita?</strong> Revisar la distribución por Tipo de documento (artículo de prensa, artículo de periódico, caricatura, revista, etc.).</li>
+      <li><strong>¿De dónde viene la información?</strong> Consultar el Fondo o fuente de origen de las publicaciones.</li>
+    </ul>
+
+    <p><strong>Analizar los datos:</strong> Al seleccionar filtros o categorías, los mapas, conteos y tablas de correspondencia (municipio-temas o país-temas) se actualizan automáticamente.</p>
+
+    <p><strong>Explorar resultados:</strong> Usar las flechas de paginación en las tablas y los controles de zoom o pantalla completa en los mapas para revisar el detalle.</p>
+
+    <p><strong>Reiniciar y/o limpiar la búsqueda:</strong> Limpiar o restablecer los filtros activos para volver a la vista general del fondo.</p>
+
+    <button class="btn-cerrar" onclick="window.close()">Cerrar ventana</button>
+  </div>
+
+</body>
+</html>
